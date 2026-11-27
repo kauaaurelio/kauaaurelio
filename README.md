@@ -6,7 +6,8 @@ Cada projeto mostra o método: dados usados, técnica, validação e limitaçõe
 
 ## Projetos
 - Primeiro projeto orquestrando IA para dados públicos: https://github.com/kauaaurelio/gastos-cartao-governo-federal
-- Projeto escolar (2023): https://github.com/kauaaurelio/canoasreporta
+- Projeto escolar - Canoas Reporta (2023): https://github.com/kauaaurelio/canoasreporta
+- Canoas Reporta V2: https://github.com/kauaaurelio/canoasreporta-V2
 
 ## Contato
 - LinkedIn: https://www.linkedin.com/in/kauaaurelio/
