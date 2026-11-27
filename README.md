@@ -5,7 +5,8 @@ Construo projetos de IA aplicada usando dados públicos e sintéticos: gastos, l
 Cada projeto mostra o método: dados usados, técnica, validação e limitações.
 
 ## Projetos
-- Em breve;
+- Primeiro projeto orquestrando IA para dados públicos: https://github.com/kauaaurelio/gastos-cartao-governo-federal
+- Projeto escolar (2023): https://github.com/kauaaurelio/canoasreporta
 
 ## Contato
 - LinkedIn: https://www.linkedin.com/in/kauaaurelio/
